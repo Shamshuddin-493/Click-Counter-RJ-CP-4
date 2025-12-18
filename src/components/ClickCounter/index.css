@@ -1,0 +1,24 @@
+/* Write your CSS here */
+.hd {
+  text-align: center;
+}
+.counter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'roboto';
+}
+
+.value {
+  color: #c20a72;
+}
+
+.button {
+  background-color: aqua;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  height: 40px;
+  width: 100px;
+}
